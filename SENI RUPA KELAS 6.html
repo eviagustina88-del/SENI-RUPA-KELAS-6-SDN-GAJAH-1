@@ -1,0 +1,1570 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAS Seni Rupa Kelas VI - SD Negeri Gajah 1</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Fredoka & Plus Jakarta Sans untuk tampilan ramah anak namun sangat jelas dibaca -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        display: ['"Fredoka"', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            50: '#eff6ff',
+                            100: '#dbeafe',
+                            500: '#3b82f6',
+                            600: '#2563eb',
+                            700: '#1d4ed8',
+                        },
+                        accent: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #f0f7ff;
+            background-image: radial-gradient(#bfdbfe 1px, transparent 1px);
+            background-size: 20px 20px;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .font-display {
+            font-family: 'Fredoka', sans-serif;
+        }
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #94a3b8;
+            border-radius: 9999px;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.25s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="text-slate-800 antialiased min-h-screen flex flex-col">
+
+    <!-- ==================== HEADER APLIKASI ==================== -->
+    <header class="bg-gradient-to-r from-blue-700 via-blue-600 to-indigo-700 text-white shadow-lg sticky top-0 z-30">
+        <div class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between gap-2">
+            <div class="flex items-center gap-3">
+                <div class="bg-white/15 backdrop-blur-sm p-2 rounded-2xl border border-white/25 shrink-0">
+                    <svg class="w-7 h-7 text-amber-300" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2C6.49 2 2 6.49 2 12s4.49 10 10 10c1.38 0 2.5-1.12 2.5-2.5 0-.61-.23-1.2-.64-1.67-.08-.1-.13-.21-.13-.33 0-.28.22-.5.5-.5H16c3.31 0 6-2.69 6-6 0-4.96-4.49-9-10-9zm-5.5 9c-.83 0-1.5-.67-1.5-1.5S5.67 8 6.5 8 8 8.67 8 9.5 7.33 11 6.5 11zm3-4C8.67 7 8 6.33 8 5.5S8.67 4 9.5 4s1.5.67 1.5 1.5S10.33 7 9.5 7zm5 0c-.83 0-1.5-.67-1.5-1.5S13.67 4 14.5 4s1.5.67 1.5 1.5S15.33 7 14.5 7zm3 4c-.83 0-1.5-.67-1.5-1.5S16.67 8 17.5 8s1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/>
+                    </svg>
+                </div>
+                <div>
+                    <span class="inline-block text-[10px] sm:text-xs font-bold uppercase tracking-wider bg-amber-400 text-slate-900 px-2 py-0.5 rounded-full mb-0.5">
+                        SD NEGERI GAJAH 1
+                    </span>
+                    <h1 class="font-display text-base sm:text-lg md:text-xl font-bold leading-tight">
+                        SUMATIF AKHIR SEMESTER (SAS)
+                    </h1>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-2">
+                <div id="timerBadge" class="hidden items-center gap-1.5 bg-slate-900/40 border border-white/20 px-3 py-1.5 rounded-xl font-mono text-sm sm:text-base font-bold text-amber-300">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                    <span id="timerText">01:30:00</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== KONTEN UTAMA ==================== -->
+    <main class="flex-1 max-w-4xl w-full mx-auto px-4 py-5">
+
+        <!-- 1. HALAMAN LOGIN / IDENTITAS SISWA -->
+        <section id="loginView" class="animate-fade-in">
+            <div class="bg-white rounded-3xl shadow-xl border-2 border-blue-100 overflow-hidden">
+                <div class="bg-gradient-to-br from-blue-50 via-indigo-50 to-amber-50 p-6 sm:p-8 border-b border-blue-100 text-center">
+                    <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-blue-600 text-white shadow-md mb-3">
+                        <svg class="w-9 h-9" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                        </svg>
+                    </div>
+                    <div class="text-xs font-extrabold uppercase tracking-widest text-blue-700 mb-1">
+                        SD NEGERI GAJAH 1
+                    </div>
+                    <h2 class="font-display text-2xl sm:text-3xl font-bold text-slate-800">
+                        Sumatif Akhir Semester (SAS)
+                    </h2>
+                    <p class="text-slate-600 mt-1 text-sm sm:text-base font-medium">
+                        Mata Pelajaran: <strong class="text-blue-700">Seni Rupa - Kelas VI</strong> • Tahun Pelajaran 2026 / 2027
+                    </p>
+
+                    <div class="grid grid-cols-3 gap-2 sm:gap-4 max-w-md mx-auto mt-5">
+                        <div class="bg-white p-3 rounded-2xl border border-blue-100 shadow-sm">
+                            <div class="text-xl sm:text-2xl font-display font-bold text-blue-600">15</div>
+                            <div class="text-xs font-semibold text-slate-500">Pilihan Ganda</div>
+                        </div>
+                        <div class="bg-white p-3 rounded-2xl border border-emerald-100 shadow-sm">
+                            <div class="text-xl sm:text-2xl font-display font-bold text-emerald-600">10</div>
+                            <div class="text-xs font-semibold text-slate-500">Isian Singkat</div>
+                        </div>
+                        <div class="bg-white p-3 rounded-2xl border border-amber-100 shadow-sm">
+                            <div class="text-xl sm:text-2xl font-display font-bold text-amber-600">5</div>
+                            <div class="text-xs font-semibold text-slate-500">Uraian</div>
+                        </div>
+                    </div>
+                </div>
+
+                <form id="studentForm" onsubmit="startExam(event)" class="p-6 sm:p-8 space-y-5">
+                    <div id="resumeBanner" class="hidden p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs sm:text-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                        <div>
+                            <p class="font-bold">📌 Ditemukan sesi ujian yang belum selesai!</p>
+                            <p id="resumeBannerDetail" class="text-emerald-700 mt-0.5">Atas nama Siswa</p>
+                        </div>
+                        <div class="flex items-center gap-2 shrink-0">
+                            <button type="button" onclick="resumeSavedExam()"
+                                class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs shadow-sm transition">
+                                Lanjutkan Ujian
+                            </button>
+                            <button type="button" onclick="discardSavedExam()"
+                                class="px-3 py-2 rounded-xl bg-white hover:bg-slate-100 text-slate-600 font-bold text-xs border border-slate-200 transition">
+                                Mulai Baru
+                            </button>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-bold text-slate-700 mb-1.5">
+                            Nama Lengkap Siswa <span class="text-red-500">*</span>
+                        </label>
+                        <input type="text" id="studentName" required placeholder="Contoh: Ahmad Budi Santoso"
+                            class="w-full px-4 py-3.5 rounded-2xl border-2 border-slate-200 focus:border-blue-500 focus:ring-4 focus:ring-blue-500/15 outline-none text-base font-medium transition">
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-sm font-bold text-slate-700 mb-1.5">
+                                Nomor Absen <span class="text-red-500">*</span>
+                            </label>
+                            <input type="number" id="studentAbsen" required min="1" max="60" placeholder="Contoh: 12"
+                                class="w-full px-4 py-3.5 rounded-2xl border-2 border-slate-200 focus:border-blue-500 focus:ring-4 focus:ring-blue-500/15 outline-none text-base font-medium transition">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-slate-700 mb-1.5">
+                                Kelas <span class="text-red-500">*</span>
+                            </label>
+                            <input type="text" id="studentClass" required value="VI (Enam)"
+                                class="w-full px-4 py-3.5 rounded-2xl border-2 border-slate-200 focus:border-blue-500 focus:ring-4 focus:ring-blue-500/15 outline-none text-base font-medium bg-slate-50 transition">
+                        </div>
+                    </div>
+
+                    <div class="bg-blue-50/70 border border-blue-100 rounded-2xl p-4 text-xs sm:text-sm text-blue-950 space-y-1">
+                        <p class="font-bold flex items-center gap-1.5">
+                            <span>💡</span> Petunjuk Pengerjaan:
+                        </p>
+                        <ul class="list-disc list-inside space-y-1 text-blue-900">
+                            <li>Berdoalah sebelum mulai mengerjakan soal.</li>
+                            <li>Perhatikan gambar ilustrasi pada soal untuk membantumu menjawab.</li>
+                            <li>Jawaban tersimpan otomatis di perangkat ini selama ujian berlangsung.</li>
+                            <li>Pastikan semua 30 soal terisi sebelum menekan tombol <strong>Selesai &amp; Kirim</strong>.</li>
+                        </ul>
+                    </div>
+
+                    <button type="submit"
+                        class="w-full py-4 px-6 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 active:scale-[0.99] text-white font-display font-bold text-lg sm:text-xl rounded-2xl shadow-lg shadow-blue-600/30 transition flex items-center justify-center gap-2">
+                        <span>Mulai Mengerjakan</span>
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <!-- 2. HALAMAN UJIAN (CBT INTERAKTIF) -->
+        <section id="examView" class="hidden space-y-4 animate-fade-in">
+            <div class="bg-white rounded-2xl p-4 shadow-sm border border-blue-100 space-y-3">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-blue-100 text-blue-700 font-display font-bold flex items-center justify-center text-lg" id="avatarInitial">
+                            S
+                        </div>
+                        <div>
+                            <div class="font-bold text-slate-800 text-sm sm:text-base leading-tight" id="displayStudentName">Nama Siswa</div>
+                            <div class="text-xs text-slate-500 font-medium" id="displayStudentMeta">Absen 0 • Kelas VI</div>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <div class="text-right">
+                            <div class="text-[11px] text-slate-400 font-semibold">Progres</div>
+                            <div class="text-sm font-bold text-blue-600"><span id="answeredCount">0</span> / 30</div>
+                        </div>
+                        <button type="button" onclick="toggleNavGrid()"
+                            class="bg-blue-50 hover:bg-blue-100 text-blue-700 font-bold text-xs sm:text-sm px-3.5 py-2.5 rounded-xl border border-blue-200 transition flex items-center gap-1.5">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                                <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                                <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                                <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                                <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                            </svg>
+                            <span>Daftar Soal</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden">
+                    <div id="progressBarFill" class="bg-gradient-to-r from-blue-500 to-emerald-500 h-full transition-all duration-300" style="width: 0%"></div>
+                </div>
+            </div>
+
+            <div id="navGridPanel" class="hidden bg-white rounded-2xl p-4 shadow-md border border-blue-100 animate-fade-in">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                    <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Navigasi Cepat (1 - 30)</span>
+                    <div class="flex flex-wrap items-center gap-3 text-xs font-medium">
+                        <span class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-emerald-500 inline-block"></span> Sudah</span>
+                        <span class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-amber-400 inline-block"></span> Ragu-ragu</span>
+                        <span class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-blue-600 inline-block"></span> Aktif</span>
+                        <span class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-slate-200 inline-block"></span> Belum</span>
+                    </div>
+                </div>
+                <div id="questionNumberGrid" class="grid grid-cols-6 sm:grid-cols-10 gap-2"></div>
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-lg border-2 border-blue-100 p-5 sm:p-7">
+                <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-4 border-b border-slate-100">
+                    <span id="sectionBadge" class="px-3 py-1 rounded-full text-xs font-bold bg-blue-100 text-blue-800">
+                        I. PILIHAN GANDA
+                    </span>
+                    <span id="pointsBadge" class="text-xs font-bold text-slate-400">
+                        Bobot: 2 Poin
+                    </span>
+                </div>
+
+                <div class="flex items-start gap-3 mb-5">
+                    <span id="qNumberBubble" class="w-9 h-9 sm:w-10 sm:h-10 rounded-2xl bg-blue-600 text-white font-display font-bold text-lg flex items-center justify-center shrink-0 shadow-sm">
+                        1
+                    </span>
+                    <h3 id="qText" class="text-base sm:text-lg md:text-xl font-bold text-slate-800 leading-relaxed pt-1">
+                        Pertanyaan muncul di sini...
+                    </h3>
+                </div>
+
+                <div id="qIllustrationContainer" class="hidden mb-6 bg-slate-50 border-2 border-dashed border-blue-200 rounded-2xl p-4 flex flex-col items-center justify-center">
+                    <div id="qIllustrationSvg" class="w-full max-w-xs sm:max-w-sm flex justify-center"></div>
+                    <p id="qIllustrationCaption" class="text-xs font-semibold text-slate-500 mt-2 text-center"></p>
+                </div>
+
+                <div id="answerArea" class="space-y-3"></div>
+            </div>
+
+            <div class="flex items-center justify-between gap-2 sm:gap-3 pt-1 pb-8">
+                <button type="button" id="prevBtn" onclick="prevQuestion()"
+                    class="px-4 sm:px-5 py-3.5 rounded-2xl bg-white hover:bg-slate-50 active:scale-95 text-slate-700 font-bold border-2 border-slate-200 shadow-sm transition flex items-center justify-center gap-1.5 disabled:opacity-40 disabled:pointer-events-none text-sm sm:text-base">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"></path>
+                    </svg>
+                    <span class="hidden sm:inline">Sebelumnya</span>
+                </button>
+
+                <button type="button" id="doubtBtn" onclick="toggleDoubt()"
+                    class="px-4 py-3.5 rounded-2xl bg-amber-50 hover:bg-amber-100 active:scale-95 text-amber-800 font-bold border-2 border-amber-300 shadow-sm transition flex items-center justify-center gap-1.5 text-sm sm:text-base">
+                    <span id="doubtIcon">🚩</span>
+                    <span id="doubtText">Ragu-ragu</span>
+                </button>
+
+                <button type="button" id="nextBtn" onclick="nextQuestion()"
+                    class="px-5 sm:px-6 py-3.5 rounded-2xl bg-blue-600 hover:bg-blue-700 active:scale-95 text-white font-bold shadow-md shadow-blue-600/25 transition flex items-center justify-center gap-1.5 text-sm sm:text-base">
+                    <span>Selanjutnya</span>
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"></path>
+                    </svg>
+                </button>
+
+                <button type="button" id="finishBtn" onclick="confirmSubmitExam()"
+                    class="hidden px-5 sm:px-6 py-3.5 rounded-2xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 active:scale-95 text-white font-display font-bold text-sm sm:text-lg shadow-lg shadow-emerald-600/30 transition flex items-center justify-center gap-1.5">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+                    </svg>
+                    <span>Selesai &amp; Kirim</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- 3. HALAMAN HASIL & PEMBAHASAN -->
+        <section id="resultView" class="hidden space-y-6 animate-fade-in pb-10">
+            <div class="bg-white rounded-3xl shadow-xl border-2 border-blue-100 overflow-hidden">
+                <div class="bg-gradient-to-r from-blue-700 via-indigo-700 to-blue-800 text-white p-6 sm:p-8 text-center">
+                    <span class="inline-block px-3 py-1 rounded-full bg-white/15 text-amber-300 text-xs font-bold uppercase tracking-wider mb-2">
+                        HASIL UJIAN • SD NEGERI GAJAH 1
+                    </span>
+                    <h2 class="font-display text-2xl sm:text-3xl font-bold" id="resStudentName">Nama Siswa</h2>
+                    <p class="text-blue-200 text-sm mt-0.5" id="resStudentMeta">Absen 1 • Kelas VI</p>
+
+                    <div class="mt-6 inline-flex flex-col items-center justify-center w-36 h-36 rounded-full bg-white text-slate-900 shadow-2xl border-4 border-amber-400">
+                        <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Nilai Akhir</span>
+                        <span class="font-display text-5xl font-extrabold text-blue-700 leading-none my-1" id="resTotalScore">0</span>
+                        <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-blue-100 text-blue-800" id="resPredicate">Sangat Baik</span>
+                    </div>
+
+                    <div id="syncStatusBox" class="hidden mt-5 max-w-md mx-auto rounded-2xl p-3 text-xs sm:text-sm font-medium bg-white/10 border border-white/20">
+                    </div>
+                </div>
+
+                <div class="p-5 sm:p-6">
+                    <div class="grid grid-cols-3 gap-3 text-center">
+                        <div class="bg-blue-50 border border-blue-100 p-3.5 rounded-2xl">
+                            <div class="text-xs font-bold text-blue-600 uppercase">Pilihan Ganda</div>
+                            <div class="font-display text-2xl font-bold text-slate-800 mt-1"><span id="resPgScore">0</span><span class="text-sm text-slate-400">/30</span></div>
+                            <div class="text-[11px] text-slate-500 mt-0.5" id="resPgCorrect">0/15 Benar</div>
+                        </div>
+                        <div class="bg-emerald-50 border border-emerald-100 p-3.5 rounded-2xl">
+                            <div class="text-xs font-bold text-emerald-600 uppercase">Isian Singkat</div>
+                            <div class="font-display text-2xl font-bold text-slate-800 mt-1"><span id="resIsianScore">0</span><span class="text-sm text-slate-400">/30</span></div>
+                            <div class="text-[11px] text-slate-500 mt-0.5" id="resIsianCorrect">0/10 Benar</div>
+                        </div>
+                        <div class="bg-amber-50 border border-amber-100 p-3.5 rounded-2xl">
+                            <div class="text-xs font-bold text-amber-600 uppercase">Uraian</div>
+                            <div class="font-display text-2xl font-bold text-slate-800 mt-1"><span id="resUraianScore">0</span><span class="text-sm text-slate-400">/40</span></div>
+                            <div class="text-[11px] text-slate-500 mt-0.5">Koreksi Kata Kunci</div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap items-center justify-center gap-3 mt-6">
+                        <button type="button" onclick="downloadCSV()"
+                            class="px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-sm transition flex items-center gap-2">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
+                            </svg>
+                            <span>Unduh Bukti Nilai (CSV)</span>
+                        </button>
+                        <button type="button" onclick="resetExam()"
+                            class="px-5 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm transition">
+                            Ujian Siswa Berikutnya
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-lg border border-slate-200 p-5 sm:p-7">
+                <h3 class="font-display text-xl font-bold text-slate-800 mb-4 flex items-center gap-2">
+                    <span>📋</span> Pembahasan &amp; Koreksi Otomatis
+                </h3>
+                <div id="reviewContainer" class="space-y-4"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ==================== MODAL KONFIRMASI SELESAI ==================== -->
+    <div id="confirmModal" class="fixed inset-0 bg-slate-900/60 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl animate-fade-in">
+            <div class="w-14 h-14 rounded-2xl bg-amber-100 text-amber-600 flex items-center justify-center mx-auto mb-4">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path>
+                </svg>
+            </div>
+            <h3 class="font-display text-xl font-bold text-center text-slate-800">Kumpulkan Jawaban Sekarang?</h3>
+            <p id="confirmModalText" class="text-sm text-slate-600 text-center mt-2">
+                Pastikan kamu sudah memeriksa semua jawaban dengan teliti.
+            </p>
+            <div class="grid grid-cols-2 gap-3 mt-6">
+                <button type="button" onclick="closeConfirmModal()"
+                    class="py-3 px-4 rounded-xl bg-slate-100 hover:bg-slate-200 font-bold text-slate-700 text-sm transition">
+                    Cek Lagi
+                </button>
+                <button type="button" onclick="submitExam()"
+                    class="py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 font-bold text-white text-sm shadow-md transition">
+                    Ya, Kirim!
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== SCRIPT LOGIKA & BANK SOAL ==================== -->
+    <script>
+        /**
+         * URL Web App Google Apps Script Guru (Sudah Terpasang)
+         */
+        const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzKGDx4pjjAfd8I1ifm7eBUDM6vhbZvFSmETWHzD6hEVg5zs0QTmd74AAwqTfO1pGwI/exec";
+
+        const STORAGE_KEY = "cbt_sas_senirupa_sdngajah1_v1";
+
+        // ==================== BANK ILUSTRASI SVG EDUKATIF ====================
+        const SVG_ARTWORKS = {
+            sunflower: `
+                <svg viewBox="0 0 220 180" class="w-48 h-40">
+                    <rect width="220" height="180" rx="16" fill="#e0f2fe"/>
+                    <path d="M110 105 L110 175" stroke="#15803d" stroke-width="8" stroke-linecap="round"/>
+                    <path d="M110 145 Q80 130 70 150 Q90 160 110 148" fill="#22c55e"/>
+                    <path d="M110 135 Q140 120 150 140 Q130 150 110 138" fill="#16a34a"/>
+                    <g transform="translate(110, 75)">
+                        <g fill="#facc15" stroke="#eab308" stroke-width="1.5">
+                            <ellipse rx="10" ry="38" transform="rotate(0)"/>
+                            <ellipse rx="10" ry="38" transform="rotate(30)"/>
+                            <ellipse rx="10" ry="38" transform="rotate(60)"/>
+                            <ellipse rx="10" ry="38" transform="rotate(90)"/>
+                            <ellipse rx="10" ry="38" transform="rotate(120)"/>
+                            <ellipse rx="10" ry="38" transform="rotate(150)"/>
+                        </g>
+                        <circle r="20" fill="#78350f"/>
+                        <circle r="15" fill="#92400e" stroke="#fbbf24" stroke-width="1.5" stroke-dasharray="3 3"/>
+                    </g>
+                </svg>
+            `,
+            primaryColors: `
+                <svg viewBox="0 0 240 160" class="w-56 h-36">
+                    <rect width="240" height="160" rx="16" fill="#f8fafc"/>
+                    <circle cx="95" cy="65" r="36" fill="#ef4444" fill-opacity="0.88"/>
+                    <circle cx="145" cy="65" r="36" fill="#eab308" fill-opacity="0.88"/>
+                    <circle cx="120" cy="105" r="36" fill="#2563eb" fill-opacity="0.88"/>
+                    <text x="72" y="60" font-size="11" font-weight="bold" fill="#fff">MERAH</text>
+                    <text x="132" y="60" font-size="11" font-weight="bold" fill="#1e293b">KUNING</text>
+                    <text x="106" y="120" font-size="11" font-weight="bold" fill="#fff">BIRU</text>
+                </svg>
+            `,
+            treeTexture: `
+                <svg viewBox="0 0 220 150" class="w-52 h-36">
+                    <rect width="220" height="150" rx="16" fill="#fef3c7"/>
+                    <rect x="65" y="15" width="90" height="120" rx="8" fill="#78350f"/>
+                    <path d="M80 20 Q75 55 83 85 T78 130" stroke="#451a03" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+                    <path d="M100 18 Q108 50 98 90 T105 132" stroke="#451a03" stroke-width="4" fill="none" stroke-linecap="round"/>
+                    <path d="M122 22 Q115 60 125 95 T118 130" stroke="#451a03" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+                    <path d="M140 25 Q146 65 138 125" stroke="#451a03" stroke-width="3" fill="none" stroke-linecap="round"/>
+                    <path d="M35 75 L58 75" stroke="#d97706" stroke-width="2.5" stroke-dasharray="4 3"/>
+                    <circle cx="32" cy="75" r="5" fill="#d97706"/>
+                </svg>
+            `,
+            rhythmCircles: `
+                <svg viewBox="0 0 260 120" class="w-60 h-28">
+                    <rect width="260" height="120" rx="16" fill="#eff6ff"/>
+                    <circle cx="40" cy="60" r="14" fill="#3b82f6"/>
+                    <circle cx="85" cy="60" r="22" fill="#f59e0b"/>
+                    <circle cx="130" cy="60" r="14" fill="#3b82f6"/>
+                    <circle cx="175" cy="60" r="22" fill="#f59e0b"/>
+                    <circle cx="220" cy="60" r="14" fill="#3b82f6"/>
+                    <path d="M25 95 L235 95" stroke="#93c5fd" stroke-width="2" stroke-dasharray="5 5"/>
+                </svg>
+            `,
+            squareKnot: `
+                <svg viewBox="0 0 240 140" class="w-56 h-32">
+                    <rect width="240" height="140" rx="16" fill="#f0fdf4"/>
+                    <path d="M20 55 L95 55 Q115 55 115 70 Q115 85 95 85 L20 85" stroke="#2563eb" stroke-width="10" fill="none" stroke-linecap="round"/>
+                    <path d="M220 55 L145 55 Q125 55 125 70 Q125 85 145 85 L220 85" stroke="#ea580c" stroke-width="10" fill="none" stroke-linecap="round"/>
+                    <rect x="102" y="48" width="14" height="44" rx="6" fill="#1d4ed8"/>
+                    <rect x="124" y="48" width="14" height="44" rx="6" fill="#c2410c"/>
+                </svg>
+            `,
+            macrame: `
+                <svg viewBox="0 0 220 170" class="w-48 h-36">
+                    <rect width="220" height="170" rx="16" fill="#fffbeb"/>
+                    <rect x="35" y="20" width="150" height="10" rx="5" fill="#92400e"/>
+                    <g stroke="#d97706" stroke-width="4" stroke-linecap="round">
+                        <line x1="60" y1="30" x2="85" y2="75"/>
+                        <line x1="85" y1="30" x2="60" y2="75"/>
+                        <line x1="110" y1="30" x2="110" y2="95"/>
+                        <line x1="135" y1="30" x2="160" y2="75"/>
+                        <line x1="160" y1="30" x2="135" y2="75"/>
+                        <line x1="72" y1="75" x2="110" y2="115"/>
+                        <line x1="148" y1="75" x2="110" y2="115"/>
+                        <line x1="70" y1="115" x2="70" y2="152"/>
+                        <line x1="90" y1="115" x2="90" y2="155"/>
+                        <line x1="110" y1="115" x2="110" y2="158"/>
+                        <line x1="130" y1="115" x2="130" y2="155"/>
+                        <line x1="150" y1="115" x2="150" y2="152"/>
+                    </g>
+                    <circle cx="72" cy="75" r="6" fill="#b45309"/>
+                    <circle cx="148" cy="75" r="6" fill="#b45309"/>
+                    <circle cx="110" cy="115" r="8" fill="#b45309"/>
+                </svg>
+            `,
+            weavingSingle: `
+                <svg viewBox="0 0 220 150" class="w-48 h-36">
+                    <rect width="220" height="150" rx="16" fill="#f8fafc"/>
+                    <g transform="translate(50, 20)">
+                        <rect x="0" y="0" width="28" height="26" fill="#f59e0b" stroke="#fff" stroke-width="2"/>
+                        <rect x="30" y="0" width="28" height="26" fill="#1e293b" stroke="#fff" stroke-width="2"/>
+                        <rect x="60" y="0" width="28" height="26" fill="#f59e0b" stroke="#fff" stroke-width="2"/>
+                        <rect x="90" y="0" width="28" height="26" fill="#1e293b" stroke="#fff" stroke-width="2"/>
+
+                        <rect x="0" y="28" width="28" height="26" fill="#1e293b" stroke="#fff" stroke-width="2"/>
+                        <rect x="30" y="28" width="28" height="26" fill="#f59e0b" stroke="#fff" stroke-width="2"/>
+                        <rect x="60" y="28" width="28" height="26" fill="#1e293b" stroke="#fff" stroke-width="2"/>
+                        <rect x="90" y="28" width="28" height="26" fill="#f59e0b" stroke="#fff" stroke-width="2"/>
+
+                        <rect x="0" y="56" width="28" height="26" fill="#f59e0b" stroke="#fff" stroke-width="2"/>
+                        <rect x="30" y="56" width="28" height="26" fill="#1e293b" stroke="#fff" stroke-width="2"/>
+                        <rect x="60" y="56" width="28" height="26" fill="#f59e0b" stroke="#fff" stroke-width="2"/>
+                        <rect x="90" y="56" width="28" height="26" fill="#1e293b" stroke="#fff" stroke-width="2"/>
+
+                        <rect x="0" y="84" width="28" height="26" fill="#1e293b" stroke="#fff" stroke-width="2"/>
+                        <rect x="30" y="84" width="28" height="26" fill="#f59e0b" stroke="#fff" stroke-width="2"/>
+                        <rect x="60" y="84" width="28" height="26" fill="#1e293b" stroke="#fff" stroke-width="2"/>
+                        <rect x="90" y="84" width="28" height="26" fill="#f59e0b" stroke="#fff" stroke-width="2"/>
+                    </g>
+                </svg>
+            `,
+            bamboo: `
+                <svg viewBox="0 0 220 150" class="w-48 h-36">
+                    <rect width="220" height="150" rx="16" fill="#ecfdf5"/>
+                    <rect x="68" y="15" width="22" height="120" rx="4" fill="#22c55e"/>
+                    <line x1="66" y1="50" x2="92" y2="50" stroke="#15803d" stroke-width="4"/>
+                    <line x1="66" y1="95" x2="92" y2="95" stroke="#15803d" stroke-width="4"/>
+                    <rect x="115" y="20" width="22" height="115" rx="4" fill="#16a34a"/>
+                    <line x1="113" y1="60" x2="139" y2="60" stroke="#14532d" stroke-width="4"/>
+                    <line x1="113" y1="105" x2="139" y2="105" stroke="#14532d" stroke-width="4"/>
+                    <path d="M90 50 Q112 35 122 45 Q105 55 90 50" fill="#15803d"/>
+                    <path d="M137 60 Q162 45 172 58 Q152 68 137 60" fill="#22c55e"/>
+                </svg>
+            `,
+            souvenirKeychain: `
+                <svg viewBox="0 0 220 160" class="w-48 h-36">
+                    <rect width="220" height="160" rx="16" fill="#fdf2f8"/>
+                    <circle cx="110" cy="32" r="14" fill="none" stroke="#64748b" stroke-width="4"/>
+                    <line x1="110" y1="46" x2="110" y2="62" stroke="#64748b" stroke-width="3"/>
+                    <polygon points="110,60 150,100 110,140 70,100" fill="#fb7185" stroke="#e11d48" stroke-width="3"/>
+                    <line x1="90" y1="80" x2="130" y2="120" stroke="#ffe4e6" stroke-width="5"/>
+                    <line x1="130" y1="80" x2="90" y2="120" stroke="#ffe4e6" stroke-width="5"/>
+                </svg>
+            `
+        };
+
+        // ==================== BANK DATA 30 SOAL LENGKAP ====================
+        const QUESTIONS = [
+            // --- BAGIAN I: 15 SOAL PILIHAN GANDA (Bobot 2 Poin/Soal = 30 Poin) ---
+            {
+                id: 1,
+                type: 'pg',
+                section: 'I. PILIHAN GANDA',
+                points: 2,
+                text: 'Warna yang digunakan pada gambar bunga matahari agar terlihat seperti aslinya adalah ....',
+                svg: SVG_ARTWORKS.sunflower,
+                caption: 'Ilustrasi Bunga Matahari',
+                options: [
+                    { key: 'A', text: 'biru' },
+                    { key: 'B', text: 'ungu' },
+                    { key: 'C', text: 'kuning' },
+                    { key: 'D', text: 'hitam' }
+                ],
+                correctKey: 'C',
+                explanation: 'Kelopak bunga matahari secara alami berwarna kuning cerah agar tampak seperti aslinya.'
+            },
+            {
+                id: 2,
+                type: 'pg',
+                section: 'I. PILIHAN GANDA',
+                points: 2,
+                text: 'Warna merah, kuning, dan biru termasuk kelompok warna ....',
+                svg: SVG_ARTWORKS.primaryColors,
+                caption: 'Roda Warna Primer',
+                options: [
+                    { key: 'A', text: 'primer' },
+                    { key: 'B', text: 'sekunder' },
+                    { key: 'C', text: 'tersier' },
+                    { key: 'D', text: 'netral' }
+                ],
+                correctKey: 'A',
+                explanation: 'Merah, kuning, dan biru adalah warna primer (warna pokok/dasar) yang tidak dapat dihasilkan dari campuran warna lain.'
+            },
+            {
+                id: 3,
+                type: 'pg',
+                section: 'I. PILIHAN GANDA',
+                points: 2,
+                text: 'Permukaan kulit pohon yang terasa kasar merupakan contoh ....',
+                svg: SVG_ARTWORKS.treeTexture,
+                caption: 'Ilustrasi Tekstur Batang Pohon Berkulit Kasar',
+                options: [
+                    { key: 'A', text: 'warna' },
+                    { key: 'B', text: 'ritme' },
+                    { key: 'C', text: 'tekstur' },
+                    { key: 'D', text: 'terang gelap' }
+                ],
+                correctKey: 'C',
+                explanation: 'Tekstur adalah sifat atau nilai raba permukaan suatu benda (kasar, halus, licin, bergelombang).'
+            },
+            {
+                id: 4,
+                type: 'pg',
+                section: 'I. PILIHAN GANDA',
+                points: 2,
+                text: 'Prinsip seni rupa yang dihasilkan melalui pengulangan unsur visual secara teratur disebut ....',
+                options: [
+                    { key: 'A', text: 'komposisi' },
+                    { key: 'B', text: 'ritme' },
+                    { key: 'C', text: 'proporsi' },
+                    { key: 'D', text: 'kontras' }
+                ],
+                correctKey: 'B',
+                explanation: 'Ritme (irama) dalam seni rupa tercipta dari pengulangan unsur-unsur visual secara teratur dan berkesinambungan.'
+            },
+            {
+                id: 5,
+                type: 'pg',
+                section: 'I. PILIHAN GANDA',
+                points: 2,
+                text: 'Contoh penerapan ritme dalam seni rupa adalah ....',
+                svg: SVG_ARTWORKS.rhythmCircles,
+                caption: 'Pola Ritme Pengulangan Bentuk Lingkaran Secara Teratur',
+                options: [
+                    { key: 'A', text: 'Menggambar satu buah apel' },
+                    { key: 'B', text: 'Menggambar garis secara acak' },
+                    { key: 'C', text: 'Mengulang bentuk lingkaran secara teratur' },
+                    { key: 'D', text: 'Menggambar satu rumah' }
+                ],
+                correctKey: 'C',
+                explanation: 'Mengulang bentuk lingkaran secara teratur menghasilkan pola berirama (ritme).'
+            },
+            {
+                id: 6,
+                type: 'pg',
+                section: 'I. PILIHAN GANDA',
+                points: 2,
+                text: 'Simpul yang digunakan untuk mengikat dua tali agar menjadi satu adalah ....',
+                svg: SVG_ARTWORKS.squareKnot,
+                caption: 'Ilustrasi Simpul Mati yang Menyatukan Dua Ujung Tali',
+                options: [
+                    { key: 'A', text: 'Simpul mati' },
+                    { key: 'B', text: 'Simpul pita' },
+                    { key: 'C', text: 'Simpul hias' },
+                    { key: 'D', text: 'Simpul gantung' }
+                ],
+                correctKey: 'A',
+                explanation: 'Simpul mati berfungsi menyambung dua utas tali yang sama besar dan tidak licin agar menyatu kuat.'
+            },
+            {
+                id: 7,
+                type: 'pg',
+                section: 'I. PILIHAN GANDA',
+                points: 2,
+                text: 'Kegiatan menyatukan / mengencangkan tali menggunakan teknik tertentu disebut ....',
+                options: [
+                    { key: 'A', text: 'Melukis' },
+                    { key: 'B', text: 'Menganyam' },
+                    { key: 'C', text: 'Mengikat' },
+                    { key: 'D', text: 'Mengukir' }
+                ],
+                correctKey: 'C',
+                explanation: 'Mengikat adalah kegiatan menyatukan atau mengencangkan dua tali atau benda menggunakan teknik tertentu.'
+            },
+            {
+                id: 8,
+                type: 'pg',
+                section: 'I. PILIHAN GANDA',
+                points: 2,
+                text: 'Makrame merupakan karya seni yang dibuat dengan teknik ....',
+                svg: SVG_ARTWORKS.macrame,
+                caption: 'Ilustrasi Kerajinan Makrame Gantung dari Simpul Tali',
+                options: [
+                    { key: 'A', text: 'Melipat kertas' },
+                    { key: 'B', text: 'Mengikat dan menyimpul tali' },
+                    { key: 'C', text: 'Memahat kayu' },
+                    { key: 'D', text: 'Mencetak tanah liat' }
+                ],
+                correctKey: 'B',
+                explanation: 'Makrame adalah kerajinan tangan merangkai tali dengan teknik mengikat dan menyimpul.'
+            },
+            {
+                id: 9,
+                type: 'pg',
+                section: 'I. PILIHAN GANDA',
+                points: 2,
+                text: 'Bahan yang dapat digunakan untuk membuat karya makrame adalah ....',
+                options: [
+                    { key: 'A', text: 'Tali kur' },
+                    { key: 'B', text: 'Kaca' },
+                    { key: 'C', text: 'Batu bata' },
+                    { key: 'D', text: 'Tanah liat' }
+                ],
+                correctKey: 'A',
+                explanation: 'Tali kur, tali katun, dan benang wol adalah bahan lentur yang biasa dipakai untuk membuat makrame.'
+            },
+            {
+                id: 10,
+                type: 'pg',
+                section: 'I. PILIHAN GANDA',
+                points: 2,
+                text: 'Anyaman dibuat dengan cara ....',
+                options: [
+                    { key: 'A', text: 'Menumpuk bahan tanpa pola' },
+                    { key: 'B', text: 'Menyilangkan bahan secara teratur' },
+                    { key: 'C', text: 'Memotong bahan menjadi kecil' },
+                    { key: 'D', text: 'Mengecat permukaan bahan' }
+                ],
+                correctKey: 'B',
+                explanation: 'Menganyam adalah proses menyilangkan bahan-bahan (lungsi dan pakan) secara teratur hingga membentuk pola.'
+            },
+            {
+                id: 11,
+                type: 'pg',
+                section: 'I. PILIHAN GANDA',
+                points: 2,
+                text: 'Anyaman yang dibuat dengan cara menyilangkan bahan secara bergantian atas dan bawah disebut ....',
+                svg: SVG_ARTWORKS.weavingSingle,
+                caption: 'Pola Anyaman Tunggal (Silang Atas-Bawah Bergantian)',
+                options: [
+                    { key: 'A', text: 'Anyaman tunggal' },
+                    { key: 'B', text: 'Anyaman lilit' },
+                    { key: 'C', text: 'Anyaman kepang' },
+                    { key: 'D', text: 'Anyaman lingkar' }
+                ],
+                correctKey: 'A',
+                explanation: 'Anyaman tunggal menyilangkan satu helai bahan secara bergantian satu atas dan satu bawah.'
+            },
+            {
+                id: 12,
+                type: 'pg',
+                section: 'I. PILIHAN GANDA',
+                points: 2,
+                text: 'Salah satu bahan alam yang dapat digunakan untuk membuat anyaman adalah ....',
+                svg: SVG_ARTWORKS.bamboo,
+                caption: 'Ilustrasi Ruas Batang Bambu Sebagai Bahan Alam',
+                options: [
+                    { key: 'A', text: 'Plastik' },
+                    { key: 'B', text: 'Kertas' },
+                    { key: 'C', text: 'Bambu' },
+                    { key: 'D', text: 'Kaca' }
+                ],
+                correctKey: 'C',
+                explanation: 'Bambu, rotan, daun pandan, dan eceng gondok merupakan bahan alam untuk membuat anyaman.'
+            },
+            {
+                id: 13,
+                type: 'pg',
+                section: 'I. PILIHAN GANDA',
+                points: 2,
+                text: 'Berikut ini yang termasuk contoh souvenir dari anyaman adalah ....',
+                svg: SVG_ARTWORKS.souvenirKeychain,
+                caption: 'Ilustrasi Souvenir Gantungan Kunci Anyaman',
+                options: [
+                    { key: 'A', text: 'Gelas kaca' },
+                    { key: 'B', text: 'Gantungan kunci anyaman' },
+                    { key: 'C', text: 'Patung batu' },
+                    { key: 'D', text: 'Lukisan kanvas' }
+                ],
+                correctKey: 'B',
+                explanation: 'Gantungan kunci anyaman adalah contoh cendera mata (souvenir) yang dibuat dengan teknik menganyam.'
+            },
+            {
+                id: 14,
+                type: 'pg',
+                section: 'I. PILIHAN GANDA',
+                points: 2,
+                text: 'Salah satu tujuan membuat souvenir dari anyaman adalah ....',
+                options: [
+                    { key: 'A', text: 'Menghabiskan bahan' },
+                    { key: 'B', text: 'Mengurangi kreativitas' },
+                    { key: 'C', text: 'Merusak bahan alam' },
+                    { key: 'D', text: 'Menghasilkan benda yang bermanfaat dan menarik' }
+                ],
+                correctKey: 'D',
+                explanation: 'Souvenir anyaman dibuat agar menghasilkan benda pakai/hias yang bermanfaat sekaligus bernilai estetika (menarik).'
+            },
+            {
+                id: 15,
+                type: 'pg',
+                section: 'I. PILIHAN GANDA',
+                points: 2,
+                text: 'Agar hasil anyaman terlihat rapi, kita harus ....',
+                options: [
+                    { key: 'A', text: 'Menganyam secara asal-asalan' },
+                    { key: 'B', text: 'Menggunakan bahan yang rusak' },
+                    { key: 'C', text: 'Menyusun dan menyilangkan bahan dengan teratur' },
+                    { key: 'D', text: 'Membiarkan anyaman longgar' }
+                ],
+                correctKey: 'C',
+                explanation: 'Menyusun dan menyilangkan helai bahan secara teratur dan rapat membuat hasil anyaman kuat dan rapi.'
+            },
+
+            // --- BAGIAN II: 10 SOAL ISIAN SINGKAT (Bobot 3 Poin/Soal = 30 Poin) ---
+            {
+                id: 16,
+                type: 'isian',
+                section: 'II. ISIAN SINGKAT',
+                points: 3,
+                text: 'Warna merah, kuning, dan biru disebut warna ....',
+                placeholder: 'Ketik jawaban singkat di sini...',
+                acceptedAnswers: ['primer', 'warna primer'],
+                displayKey: 'Primer'
+            },
+            {
+                id: 17,
+                type: 'isian',
+                section: 'II. ISIAN SINGKAT',
+                points: 3,
+                text: 'Sifat permukaan suatu benda yang dapat dirasakan oleh kulit disebut ....',
+                placeholder: 'Ketik jawaban singkat di sini...',
+                acceptedAnswers: ['tekstur', 'tektur'],
+                displayKey: 'Tekstur'
+            },
+            {
+                id: 18,
+                type: 'isian',
+                section: 'II. ISIAN SINGKAT',
+                points: 3,
+                text: 'Pengulangan unsur-unsur rupa secara teratur disebut ....',
+                placeholder: 'Ketik jawaban singkat di sini...',
+                acceptedAnswers: ['ritme', 'irama'],
+                displayKey: 'Ritme'
+            },
+            {
+                id: 19,
+                type: 'isian',
+                section: 'II. ISIAN SINGKAT',
+                points: 3,
+                text: 'Simpul yang digunakan untuk menyatukan dua ujung tali disebut simpul ....',
+                placeholder: 'Ketik jawaban singkat di sini...',
+                acceptedAnswers: ['mati', 'simpul mati'],
+                displayKey: 'Mati'
+            },
+            {
+                id: 20,
+                type: 'isian',
+                section: 'II. ISIAN SINGKAT',
+                points: 3,
+                text: 'Kegiatan menyatukan dua atau lebih tali dengan cara tertentu disebut ....',
+                placeholder: 'Ketik jawaban singkat di sini...',
+                acceptedAnswers: ['mengikat', 'ikatan'],
+                displayKey: 'Mengikat'
+            },
+            {
+                id: 21,
+                type: 'isian',
+                section: 'II. ISIAN SINGKAT',
+                points: 3,
+                text: 'Karya seni yang dibuat dengan teknik menyimpul dan mengikat tali disebut ....',
+                placeholder: 'Ketik jawaban singkat di sini...',
+                acceptedAnswers: ['makrame', 'macrame'],
+                displayKey: 'Makrame'
+            },
+            {
+                id: 22,
+                type: 'isian',
+                section: 'II. ISIAN SINGKAT',
+                points: 3,
+                text: 'Salah satu bahan alam yang sering digunakan untuk membuat anyaman adalah ....',
+                placeholder: 'Contoh: bambu / rotan / pandan...',
+                acceptedAnswers: ['bambu', 'rotan', 'pandan', 'daun pandan', 'daun kelapa', 'janur', 'eceng gondok', 'mendong'],
+                displayKey: 'Bambu (atau rotan, pandan, daun kelapa)'
+            },
+            {
+                id: 23,
+                type: 'isian',
+                section: 'II. ISIAN SINGKAT',
+                points: 3,
+                text: 'Teknik membuat anyaman dilakukan dengan cara menyilangkan bahan secara ....',
+                placeholder: 'Ketik jawaban singkat di sini...',
+                acceptedAnswers: ['bergantian', 'bersilangan', 'teratur', 'bergantian atau bersilangan', 'atas dan bawah'],
+                displayKey: 'Bergantian atau bersilangan'
+            },
+            {
+                id: 24,
+                type: 'isian',
+                section: 'II. ISIAN SINGKAT',
+                points: 3,
+                text: 'Contoh souvenir yang dapat dibuat dari bahan anyaman adalah ....',
+                placeholder: 'Contoh: gantungan kunci / tempat pensil...',
+                acceptedAnswers: ['gantungan kunci', 'tempat pensil', 'tas kecil', 'tas', 'dompet', 'kipas', 'tatakan gelas', 'bros', 'kotak tisu', 'tempat tisu'],
+                displayKey: 'Gantungan kunci, tempat pensil, atau tas kecil'
+            },
+            {
+                id: 25,
+                type: 'isian',
+                section: 'II. ISIAN SINGKAT',
+                points: 3,
+                text: 'Agar hasil anyaman kuat dan rapi, bahan harus disusun dengan ....',
+                placeholder: 'Ketik jawaban singkat di sini...',
+                acceptedAnswers: ['teratur dan rapat', 'rapat dan teratur', 'teratur', 'rapat', 'rapi'],
+                displayKey: 'Teratur dan rapat'
+            },
+
+            // --- BAGIAN III: 5 SOAL URAIAN (Bobot 8 Poin/Soal = 40 Poin) ---
+            {
+                id: 26,
+                type: 'uraian',
+                section: 'III. URAIAN',
+                points: 8,
+                text: 'Apa yang dimaksud dengan kontras (contrast) dalam hubungan dengan ritme dalam seni rupa?',
+                placeholder: 'Tuliskan penjelasanmu secara lengkap dan jelas...',
+                keywords: ['mencolok', 'perbedaan', 'warna', 'bentuk', 'ukuran', 'tekstur', 'unsur'],
+                minKeywords: 3,
+                idealAnswer: 'Kontras adalah unsur yang mencolok antara unsur-unsur visual seperti warna, bentuk, ukuran atau tekstur.'
+            },
+            {
+                id: 27,
+                type: 'uraian',
+                section: 'III. URAIAN',
+                points: 8,
+                text: 'Mengapa dinamika visual penting dalam sebuah karya seni?',
+                placeholder: 'Tuliskan alasan pentingnya dinamika visual...',
+                keywords: ['mata', 'ide', 'emosi', 'keindahan', 'menarik', 'hidup', 'pesan', 'langsung'],
+                minKeywords: 3,
+                idealAnswer: 'Karena dinamika visual merupakan unsur fisik yang ditangkap oleh mata berfungsi menyampaikan ide, emosi, dan keindahan secara langsung.'
+            },
+            {
+                id: 28,
+                type: 'uraian',
+                section: 'III. URAIAN',
+                points: 8,
+                text: 'Bagaimana ikatan dan simpul mencerminkan kreativitas manusia?',
+                placeholder: 'Tuliskan pendapatmu di sini...',
+                keywords: ['kreativitas', 'teknis', 'estetika', 'keindahan', 'purba', 'seni', 'fungsi', 'perpaduan'],
+                minKeywords: 3,
+                idealAnswer: 'Ikatan dan simpul mencerminkan kreativitas manusia sebagai perpaduan antara kecerdikan teknis dan rasa estetika yang berkembang sejak zaman purba.'
+            },
+            {
+                id: 29,
+                type: 'uraian',
+                section: 'III. URAIAN',
+                points: 8,
+                text: 'Jelaskan perbedaan anyaman tunggal dan anyaman ganda serta berikan contohnya!',
+                placeholder: 'Jelaskan pengertian anyaman tunggal, anyaman ganda, dan contohnya...',
+                keywords: ['satu', 'dua', 'tikar', 'pandan', 'kelapa', 'plastik', 'tebal', 'kuat', 'bergantian', 'bersamaan'],
+                minKeywords: 4,
+                idealAnswer: 'Anyaman tunggal dibuat dengan menyilangkan bahan satu per satu secara bergantian atas dan bawah (contoh: anyaman tikar pandan atau daun kelapa). Anyaman ganda dibuat dengan menyilangkan dua atau lebih bahan secara bersamaan sehingga menghasilkan anyaman yang lebih tebal dan kuat (contoh: anyaman tikar plastik).'
+            },
+            {
+                id: 30,
+                type: 'uraian',
+                section: 'III. URAIAN',
+                points: 8,
+                text: 'Jelaskan langkah-langkah membuat souvenir sederhana dari bahan anyaman!',
+                placeholder: 'Tuliskan urutan langkah membuat souvenir anyaman...',
+                keywords: ['menyiapkan', 'bahan', 'memotong', 'menyusun', 'menyilangkan', 'merapikan', 'hiasan', 'ukur'],
+                minKeywords: 4,
+                idealAnswer: 'a) Menyiapkan bahan seperti kertas, pita plastik, atau bambu tipis; b) Memotong bahan sesuai ukuran; c) Menyusun bahan sebagai dasar anyaman; d) Menyilangkan bahan secara bergantian dan teratur; e) Merapikan bagian tepi anyaman; f) Menambahkan hiasan agar souvenir terlihat menarik.'
+            }
+        ];
+
+        // ==================== STATE APLIKASI ====================
+        let currentIndex = 0;
+        let userAnswers = {};
+        let doubtFlags = {};
+        let studentInfo = { name: '', absen: '', kelas: 'VI (Enam)' };
+        let timerInterval = null;
+        let secondsLeft = 90 * 60;
+        let lastEvaluationResult = null;
+
+        // ==================== INISIALISASI & LOCALSTORAGE ====================
+        window.addEventListener('DOMContentLoaded', () => {
+            checkSavedSession();
+        });
+
+        function checkSavedSession() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY);
+                if (!raw) return;
+                const saved = JSON.parse(raw);
+                if (saved && saved.studentInfo && saved.studentInfo.name && !saved.isFinished) {
+                    const banner = document.getElementById('resumeBanner');
+                    const detail = document.getElementById('resumeBannerDetail');
+                    const answeredCnt = Object.values(saved.userAnswers || {}).filter(v => String(v).trim() !== '').length;
+                    detail.innerText = `Atas nama ${saved.studentInfo.name} (Absen ${saved.studentInfo.absen}) • ${answeredCnt}/30 soal terjawab`;
+                    banner.classList.remove('hidden');
+                }
+            } catch (e) {}
+        }
+
+        function saveStateToStorage() {
+            try {
+                const payload = {
+                    studentInfo,
+                    userAnswers,
+                    doubtFlags,
+                    currentIndex,
+                    secondsLeft,
+                    isFinished: false
+                };
+                localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+            } catch (e) {}
+        }
+
+        function resumeSavedExam() {
+            try {
+                const raw = localStorage.getItem(STORAGE_KEY);
+                if (!raw) return;
+                const saved = JSON.parse(raw);
+                studentInfo = saved.studentInfo;
+                userAnswers = saved.userAnswers || {};
+                doubtFlags = saved.doubtFlags || {};
+                currentIndex = saved.currentIndex || 0;
+                secondsLeft = saved.secondsLeft || (90 * 60);
+
+                launchExamScreen();
+            } catch (e) {
+                discardSavedExam();
+            }
+        }
+
+        function discardSavedExam() {
+            localStorage.removeItem(STORAGE_KEY);
+            document.getElementById('resumeBanner').classList.add('hidden');
+        }
+
+        // ==================== MULAI UJIAN ====================
+        function startExam(e) {
+            e.preventDefault();
+            const name = document.getElementById('studentName').value.trim();
+            const absen = document.getElementById('studentAbsen').value.trim();
+            const kelas = document.getElementById('studentClass').value.trim() || 'VI (Enam)';
+
+            if (!name || !absen) return;
+
+            studentInfo = { name, absen, kelas };
+            userAnswers = {};
+            doubtFlags = {};
+            currentIndex = 0;
+            secondsLeft = 90 * 60;
+
+            saveStateToStorage();
+            launchExamScreen();
+        }
+
+        function launchExamScreen() {
+            document.getElementById('displayStudentName').innerText = studentInfo.name;
+            document.getElementById('displayStudentMeta').innerText = `No. Absen ${studentInfo.absen} • Kelas ${studentInfo.kelas}`;
+            document.getElementById('avatarInitial').innerText = studentInfo.name.charAt(0).toUpperCase();
+
+            document.getElementById('loginView').classList.add('hidden');
+            document.getElementById('resultView').classList.add('hidden');
+            document.getElementById('examView').classList.remove('hidden');
+
+            startTimer();
+            renderQuestionGrid();
+            renderQuestion(currentIndex);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function startTimer() {
+            clearInterval(timerInterval);
+            const badge = document.getElementById('timerBadge');
+            badge.classList.remove('hidden');
+            badge.classList.add('flex');
+
+            updateTimerDisplay();
+            timerInterval = setInterval(() => {
+                secondsLeft--;
+                if (secondsLeft <= 0) {
+                    clearInterval(timerInterval);
+                    submitExam();
+                    return;
+                }
+                if (secondsLeft % 5 === 0) saveStateToStorage();
+                updateTimerDisplay();
+            }, 1000);
+        }
+
+        function updateTimerDisplay() {
+            const hrs = Math.floor(secondsLeft / 3600);
+            const mins = Math.floor((secondsLeft % 3600) / 60);
+            const secs = secondsLeft % 60;
+            document.getElementById('timerText').innerText =
+                `${String(hrs).padStart(2, '0')}:${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+        }
+
+        // ==================== RENDER SOAL & NAVIGASI ====================
+        function toggleNavGrid() {
+            const panel = document.getElementById('navGridPanel');
+            panel.classList.toggle('hidden');
+        }
+
+        function toggleDoubt() {
+            const qId = QUESTIONS[currentIndex].id;
+            doubtFlags[qId] = !doubtFlags[qId];
+            saveStateToStorage();
+            updateDoubtButtonUI(qId);
+            renderQuestionGrid();
+        }
+
+        function updateDoubtButtonUI(qId) {
+            const btn = document.getElementById('doubtBtn');
+            const txt = document.getElementById('doubtText');
+            if (doubtFlags[qId]) {
+                btn.className = 'px-4 py-3.5 rounded-2xl bg-amber-400 hover:bg-amber-500 active:scale-95 text-slate-900 font-bold border-2 border-amber-500 shadow-sm transition flex items-center justify-center gap-1.5 text-sm sm:text-base';
+                txt.innerText = 'Ragu-ragu ✓';
+            } else {
+                btn.className = 'px-4 py-3.5 rounded-2xl bg-amber-50 hover:bg-amber-100 active:scale-95 text-amber-800 font-bold border-2 border-amber-300 shadow-sm transition flex items-center justify-center gap-1.5 text-sm sm:text-base';
+                txt.innerText = 'Ragu-ragu';
+            }
+        }
+
+        function renderQuestionGrid() {
+            const grid = document.getElementById('questionNumberGrid');
+            grid.innerHTML = '';
+
+            let answeredTotal = 0;
+            QUESTIONS.forEach((q, idx) => {
+                const ans = userAnswers[q.id];
+                const isAnswered = ans !== undefined && String(ans).trim() !== '';
+                const isDoubt = !!doubtFlags[q.id];
+                if (isAnswered) answeredTotal++;
+
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.innerText = q.id;
+                btn.onclick = () => {
+                    renderQuestion(idx);
+                    if (window.innerWidth < 640) {
+                        document.getElementById('navGridPanel').classList.add('hidden');
+                    }
+                };
+
+                let baseClass = 'h-10 rounded-xl font-bold text-sm transition flex items-center justify-center ';
+                if (idx === currentIndex) {
+                    baseClass += 'bg-blue-600 text-white ring-2 ring-blue-300 shadow';
+                } else if (isDoubt) {
+                    baseClass += 'bg-amber-400 text-slate-900 hover:bg-amber-500';
+                } else if (isAnswered) {
+                    baseClass += 'bg-emerald-500 text-white hover:bg-emerald-600';
+                } else {
+                    baseClass += 'bg-slate-100 text-slate-600 hover:bg-slate-200';
+                }
+                btn.className = baseClass;
+                grid.appendChild(btn);
+            });
+
+            document.getElementById('answeredCount').innerText = answeredTotal;
+            const pct = Math.round((answeredTotal / QUESTIONS.length) * 100);
+            document.getElementById('progressBarFill').style.width = `${pct}%`;
+        }
+
+        function renderQuestion(index) {
+            currentIndex = index;
+            const q = QUESTIONS[index];
+
+            const sectionBadge = document.getElementById('sectionBadge');
+            sectionBadge.innerText = q.section;
+            if (q.type === 'pg') {
+                sectionBadge.className = 'px-3 py-1 rounded-full text-xs font-bold bg-blue-100 text-blue-800';
+            } else if (q.type === 'isian') {
+                sectionBadge.className = 'px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800';
+            } else {
+                sectionBadge.className = 'px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-800';
+            }
+
+            document.getElementById('pointsBadge').innerText = `Bobot: ${q.points} Poin`;
+            document.getElementById('qNumberBubble').innerText = q.id;
+            document.getElementById('qText').innerText = q.text;
+
+            const illContainer = document.getElementById('qIllustrationContainer');
+            if (q.svg) {
+                illContainer.classList.remove('hidden');
+                document.getElementById('qIllustrationSvg').innerHTML = q.svg;
+                document.getElementById('qIllustrationCaption').innerText = q.caption || '';
+            } else {
+                illContainer.classList.add('hidden');
+            }
+
+            const answerArea = document.getElementById('answerArea');
+            answerArea.innerHTML = '';
+
+            if (q.type === 'pg') {
+                q.options.forEach(opt => {
+                    const isSelected = userAnswers[q.id] === opt.key;
+                    const label = document.createElement('button');
+                    label.type = 'button';
+                    label.onclick = () => selectPgOption(q.id, opt.key);
+                    label.className = isSelected
+                        ? 'w-full text-left p-4 rounded-2xl border-2 border-blue-600 bg-blue-50/90 shadow-sm transition flex items-center gap-3.5'
+                        : 'w-full text-left p-4 rounded-2xl border-2 border-slate-200 hover:border-blue-300 hover:bg-slate-50 transition flex items-center gap-3.5';
+
+                    label.innerHTML = `
+                        <span class="w-9 h-9 rounded-xl font-display font-bold text-base flex items-center justify-center shrink-0 transition ${
+                            isSelected ? 'bg-blue-600 text-white' : 'bg-slate-100 text-slate-700'
+                        }">${opt.key}</span>
+                        <span class="text-base sm:text-lg font-semibold ${isSelected ? 'text-blue-950' : 'text-slate-700'}">${opt.text}</span>
+                    `;
+                    answerArea.appendChild(label);
+                });
+            } else if (q.type === 'isian') {
+                const currentVal = userAnswers[q.id] || '';
+                answerArea.innerHTML = `
+                    <div class="bg-emerald-50/50 border border-emerald-200 rounded-2xl p-4">
+                        <label class="block text-xs font-bold uppercase tracking-wider text-emerald-700 mb-2">
+                            Jawaban Isian Singkat:
+                        </label>
+                        <input type="text" id="isianInput" value="${escapeHtml(currentVal)}"
+                            placeholder="${q.placeholder}"
+                            oninput="saveTextAnswer(${q.id}, this.value)"
+                            class="w-full px-4 py-3.5 rounded-xl border-2 border-emerald-300 focus:border-emerald-600 focus:ring-4 focus:ring-emerald-500/15 outline-none text-base sm:text-lg font-bold text-slate-800 bg-white">
+                    </div>
+                `;
+            } else if (q.type === 'uraian') {
+                const currentVal = userAnswers[q.id] || '';
+                answerArea.innerHTML = `
+                    <div class="bg-amber-50/50 border border-amber-200 rounded-2xl p-4">
+                        <label class="block text-xs font-bold uppercase tracking-wider text-amber-800 mb-2">
+                            Jawaban Uraian (Jelaskan dengan kalimatmu sendiri):
+                        </label>
+                        <textarea id="uraianInput" rows="4"
+                            placeholder="${q.placeholder}"
+                            oninput="saveTextAnswer(${q.id}, this.value)"
+                            class="w-full px-4 py-3.5 rounded-xl border-2 border-amber-300 focus:border-amber-600 focus:ring-4 focus:ring-amber-500/15 outline-none text-base font-medium text-slate-800 bg-white leading-relaxed">${escapeHtml(currentVal)}</textarea>
+                    </div>
+                `;
+            }
+
+            updateDoubtButtonUI(q.id);
+            document.getElementById('prevBtn').disabled = (index === 0);
+            if (index === QUESTIONS.length - 1) {
+                document.getElementById('nextBtn').classList.add('hidden');
+                document.getElementById('finishBtn').classList.remove('hidden');
+            } else {
+                document.getElementById('nextBtn').classList.remove('hidden');
+                document.getElementById('finishBtn').classList.add('hidden');
+            }
+
+            saveStateToStorage();
+            renderQuestionGrid();
+        }
+
+        function selectPgOption(qId, key) {
+            userAnswers[qId] = key;
+            saveStateToStorage();
+            renderQuestion(currentIndex);
+        }
+
+        function saveTextAnswer(qId, value) {
+            userAnswers[qId] = value;
+            saveStateToStorage();
+            renderQuestionGrid();
+        }
+
+        function prevQuestion() {
+            if (currentIndex > 0) {
+                renderQuestion(currentIndex - 1);
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        }
+
+        function nextQuestion() {
+            if (currentIndex < QUESTIONS.length - 1) {
+                renderQuestion(currentIndex + 1);
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        }
+
+        // ==================== KONFIRMASI & KOREKSI OTOMATIS ====================
+        function confirmSubmitExam() {
+            let unanswered = 0;
+            let doubtCount = 0;
+            QUESTIONS.forEach(q => {
+                const ans = userAnswers[q.id];
+                if (ans === undefined || String(ans).trim() === '') unanswered++;
+                if (doubtFlags[q.id]) doubtCount++;
+            });
+
+            let msg = 'Hebat! Semua 30 soal sudah terisi. Klik "Ya, Kirim!" untuk melihat nilaimu.';
+            if (unanswered > 0 && doubtCount > 0) {
+                msg = `Masih ada ${unanswered} soal belum diisi dan ${doubtCount} soal ditandai ragu-ragu. Yakin ingin mengumpulkan sekarang?`;
+            } else if (unanswered > 0) {
+                msg = `Masih ada ${unanswered} soal yang belum kamu isi. Apakah kamu yakin ingin menyelesaikan ujian sekarang?`;
+            } else if (doubtCount > 0) {
+                msg = `Semua soal sudah terisi, namun masih ada ${doubtCount} soal ditandai ragu-ragu. Yakin ingin mengirim sekarang?`;
+            }
+
+            document.getElementById('confirmModalText').innerText = msg;
+            const modal = document.getElementById('confirmModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeConfirmModal() {
+            const modal = document.getElementById('confirmModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function normalizeText(str) {
+            return String(str || '')
+                .toLowerCase()
+                .replace(/[.,\/#!$%\^&\*;:{}=\-_`~()?"']/g, ' ')
+                .replace(/\s+/g, ' ')
+                .trim();
+        }
+
+        function evaluateExam() {
+            let pgScore = 0;
+            let pgCorrectCount = 0;
+            let isianScore = 0;
+            let isianCorrectCount = 0;
+            let uraianScore = 0;
+
+            const details = [];
+            const pgSummaryList = [];
+            const isianSummaryList = [];
+            const uraianSummaryList = [];
+
+            QUESTIONS.forEach(q => {
+                const rawAns = userAnswers[q.id] || '';
+                const cleanAns = normalizeText(rawAns);
+
+                if (q.type === 'pg') {
+                    const isCorrect = (rawAns === q.correctKey);
+                    const earned = isCorrect ? q.points : 0;
+                    if (isCorrect) {
+                        pgScore += q.points;
+                        pgCorrectCount++;
+                    }
+                    pgSummaryList.push(`${q.id}:${rawAns || '-'}(${isCorrect ? 'B' : 'S'})`);
+                    details.push({
+                        q,
+                        userAnswer: rawAns || '(Tidak dijawab)',
+                        isCorrect,
+                        earned,
+                        maxPoints: q.points
+                    });
+                } else if (q.type === 'isian') {
+                    const isCorrect = q.acceptedAnswers.some(acc => {
+                        const normAcc = normalizeText(acc);
+                        return cleanAns === normAcc || (cleanAns.length >= 3 && cleanAns.includes(normAcc));
+                    });
+                    const earned = isCorrect ? q.points : 0;
+                    if (isCorrect) {
+                        isianScore += q.points;
+                        isianCorrectCount++;
+                    }
+                    isianSummaryList.push(`${q.id}:${rawAns || '-'}(${isCorrect ? 'B' : 'S'})`);
+                    details.push({
+                        q,
+                        userAnswer: rawAns || '(Tidak dijawab)',
+                        isCorrect,
+                        earned,
+                        maxPoints: q.points
+                    });
+                } else if (q.type === 'uraian') {
+                    let matchedCount = 0;
+                    if (cleanAns.length > 0) {
+                        q.keywords.forEach(kw => {
+                            if (cleanAns.includes(normalizeText(kw))) matchedCount++;
+                        });
+                    }
+                    let earned = 0;
+                    if (cleanAns.length === 0) {
+                        earned = 0;
+                    } else if (matchedCount >= q.minKeywords) {
+                        earned = q.points;
+                    } else if (matchedCount > 0) {
+                        earned = Math.min(q.points, Math.round((matchedCount / q.minKeywords) * q.points));
+                        if (earned < 3) earned = 3;
+                    } else if (cleanAns.length >= 12) {
+                        earned = 2;
+                    }
+                    uraianScore += earned;
+                    uraianSummaryList.push(`${q.id}:[${earned}pt] ${rawAns || '-'}`);
+                    details.push({
+                        q,
+                        userAnswer: rawAns || '(Tidak dijawab)',
+                        isCorrect: earned >= 6,
+                        earned,
+                        maxPoints: q.points
+                    });
+                }
+            });
+
+            const totalScore = pgScore + isianScore + uraianScore;
+            return {
+                nama: studentInfo.name,
+                absen: studentInfo.absen,
+                kelas: studentInfo.kelas,
+                skorPG: pgScore,
+                pgCorrectCount,
+                skorIsian: isianScore,
+                isianCorrectCount,
+                skorUraian: uraianScore,
+                nilaiAkhir: totalScore,
+                jawabanPG: pgSummaryList.join(', '),
+                jawabanIsian: isianSummaryList.join(' | '),
+                jawabanUraian: uraianSummaryList.join(' | '),
+                details
+            };
+        }
+
+        function submitExam() {
+            closeConfirmModal();
+            clearInterval(timerInterval);
+            document.getElementById('timerBadge').classList.add('hidden');
+            localStorage.removeItem(STORAGE_KEY);
+
+            const res = evaluateExam();
+            lastEvaluationResult = res;
+
+            document.getElementById('examView').classList.add('hidden');
+            document.getElementById('resultView').classList.remove('hidden');
+
+            document.getElementById('resStudentName').innerText = res.nama;
+            document.getElementById('resStudentMeta').innerText = `No. Absen ${res.absen} • Kelas ${res.kelas} • SD Negeri Gajah 1`;
+            document.getElementById('resTotalScore').innerText = res.nilaiAkhir;
+            document.getElementById('resPgScore').innerText = res.skorPG;
+            document.getElementById('resPgCorrect').innerText = `${res.pgCorrectCount}/15 Benar`;
+            document.getElementById('resIsianScore').innerText = res.skorIsian;
+            document.getElementById('resIsianCorrect').innerText = `${res.isianCorrectCount}/10 Benar`;
+            document.getElementById('resUraianScore').innerText = res.skorUraian;
+
+            const pred = document.getElementById('resPredicate');
+            if (res.nilaiAkhir >= 90) pred.innerText = 'Sangat Baik (A)';
+            else if (res.nilaiAkhir >= 80) pred.innerText = 'Baik (B)';
+            else if (res.nilaiAkhir >= 70) pred.innerText = 'Cukup (C)';
+            else pred.innerText = 'Terus Berlatih!';
+
+            renderReviewList(res.details);
+            sendToGoogleSheetsSilently(res);
+
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function renderReviewList(details) {
+            const container = document.getElementById('reviewContainer');
+            container.innerHTML = '';
+
+            details.forEach(item => {
+                const q = item.q;
+                const card = document.createElement('div');
+                const borderColor = item.earned === item.maxPoints
+                    ? 'border-emerald-200 bg-emerald-50/30'
+                    : (item.earned > 0 ? 'border-amber-200 bg-amber-50/30' : 'border-red-200 bg-red-50/30');
+
+                card.className = `p-4 rounded-2xl border-2 ${borderColor}`;
+
+                let keyDisplay = '';
+                if (q.type === 'pg') {
+                    const rightOpt = q.options.find(o => o.key === q.correctKey);
+                    keyDisplay = `<strong>${q.correctKey}. ${rightOpt.text}</strong> <span class="text-slate-500 block mt-1 text-xs">${q.explanation}</span>`;
+                } else if (q.type === 'isian') {
+                    keyDisplay = `<strong>${q.displayKey}</strong>`;
+                } else {
+                    keyDisplay = `<span class="text-slate-700">${q.idealAnswer}</span>`;
+                }
+
+                card.innerHTML = `
+                    <div class="flex items-start justify-between gap-2 mb-2">
+                        <span class="text-xs font-bold px-2.5 py-0.5 rounded-lg bg-slate-800 text-white">Soal No. ${q.id}</span>
+                        <span class="text-xs font-bold px-2.5 py-0.5 rounded-lg ${
+                            item.earned === item.maxPoints ? 'bg-emerald-100 text-emerald-800' : 'bg-amber-100 text-amber-800'
+                        }">Skor: ${item.earned} / ${item.maxPoints}</span>
+                    </div>
+                    <p class="font-bold text-slate-800 text-sm sm:text-base mb-2">${q.text}</p>
+                    <div class="text-xs sm:text-sm space-y-1 bg-white p-3 rounded-xl border border-slate-100">
+                        <div><span class="font-semibold text-slate-500">Jawabanmu:</span> <span class="font-bold text-slate-800">${escapeHtml(item.userAnswer)}</span></div>
+                        <div><span class="font-semibold text-emerald-700">Kunci / Acuan:</span> ${keyDisplay}</div>
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        // ==================== PENGIRIMAN KE GOOGLE SHEETS & UNDUH CSV ====================
+        async function sendToGoogleSheetsSilently(res) {
+            const url = (GOOGLE_SCRIPT_URL || '').trim();
+            const statusBox = document.getElementById('syncStatusBox');
+
+            if (!url) {
+                statusBox.classList.add('hidden');
+                return;
+            }
+
+            statusBox.classList.remove('hidden');
+            statusBox.className = 'mt-5 max-w-md mx-auto rounded-2xl p-3 text-xs sm:text-sm font-medium bg-white/15 border border-white/25 text-white';
+            statusBox.innerHTML = '⏳ Menyimpan hasil ujian ke server sekolah...';
+
+            try {
+                await fetch(url, {
+                    method: 'POST',
+                    mode: 'no-cors',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        nama: res.nama,
+                        absen: res.absen,
+                        kelas: res.kelas,
+                        skorPG: res.skorPG,
+                        skorIsian: res.skorIsian,
+                        skorUraian: res.skorUraian,
+                        nilaiAkhir: res.nilaiAkhir,
+                        jawabanPG: res.jawabanPG,
+                        jawabanIsian: res.jawabanIsian,
+                        jawabanUraian: res.jawabanUraian
+                    })
+                });
+
+                statusBox.className = 'mt-5 max-w-md mx-auto rounded-2xl p-3 text-xs sm:text-sm font-bold bg-emerald-500/25 border border-emerald-300/50 text-emerald-100';
+                statusBox.innerHTML = '✅ Hasil ujian telah tersimpan.';
+            } catch (err) {
+                statusBox.classList.add('hidden');
+            }
+        }
+
+        function downloadCSV() {
+            if (!lastEvaluationResult) return;
+            const r = lastEvaluationResult;
+            const headers = [
+                'Waktu', 'Sekolah', 'Nama Siswa', 'No Absen', 'Kelas',
+                'Skor PG (30)', 'Skor Isian (30)', 'Skor Uraian (40)',
+                'Nilai Akhir (100)', 'Detail PG', 'Detail Isian', 'Detail Uraian'
+            ];
+            const row = [
+                `"${new Date().toLocaleString('id-ID')}"`,
+                '"SD Negeri Gajah 1"',
+                `"${r.nama}"`,
+                `"${r.absen}"`,
+                `"${r.kelas}"`,
+                r.skorPG,
+                r.skorIsian,
+                r.skorUraian,
+                r.nilaiAkhir,
+                `"${r.jawabanPG}"`,
+                `"${r.jawabanIsian}"`,
+                `"${r.jawabanUraian.replace(/"/g, '""')}"`
+            ];
+
+            const csvContent = 'data:text/csv;charset=utf-8,' + headers.join(',') + '\n' + row.join(',');
+            const encodedUri = encodeURI(csvContent);
+            const link = document.createElement('a');
+            link.setAttribute('href', encodedUri);
+            link.setAttribute('download', `SAS_SeniRupa_SDNGajah1_${r.absen}_${r.nama.replace(/\s+/g, '_')}.csv`);
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        }
+
+        function resetExam() {
+            localStorage.removeItem(STORAGE_KEY);
+            document.getElementById('resumeBanner').classList.add('hidden');
+            document.getElementById('studentName').value = '';
+            document.getElementById('studentAbsen').value = '';
+            document.getElementById('resultView').classList.add('hidden');
+            document.getElementById('loginView').classList.remove('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function escapeHtml(text) {
+            return String(text || '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;');
+        }
+    </script>
+</body>
+</html>
